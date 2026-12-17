@@ -1,0 +1,92 @@
+{
+  "name": "Grain GTM \u2013 HubSpot read-only API connection",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "id": "46251902-4b1d-4887-90bd-06127e8ab824",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Read company page",
+      "id": "dcf678d5-2f5c-4ced-956c-fd5ee3ed76e3",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "url": "https://api.hubapi.com/crm/v3/objects/companies",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "limit",
+              "value": "100"
+            },
+            {
+              "name": "properties",
+              "value": "hs_object_id"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 15000
+        }
+      }
+    },
+    {
+      "name": "Aggregate connection evidence",
+      "id": "64649df2-b7fb-47d7-858f-30ca0a55cbb0",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        490,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const page = $input.first().json;\nif (!Array.isArray(page.results)) throw new Error('Unexpected HubSpot response');\nconst ids = page.results.map(r => String(r.id));\nif (ids.some(id => !id || id === 'undefined')) throw new Error('Missing company identifier');\nreturn [{json: {status: 'connected', recordsOnPage: ids.length, distinctRecords: new Set(ids).size, morePages: Boolean(page.paging?.next?.after), writes: 0}}];"
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read company page",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read company page": {
+      "main": [
+        [
+          {
+            "node": "Aggregate connection evidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false
+  }
+}
