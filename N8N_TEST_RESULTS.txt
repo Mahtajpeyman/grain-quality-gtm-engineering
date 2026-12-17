@@ -1,0 +1,7 @@
+n8n 2.50.15 | actual localhost workflow integration test | 2026-12-17
+Missing auth: 403
+Authenticated n8n -> Python: 200 created
+Replay: 200 replay
+Database: 1 account; sent: 0
+Evidence score: 75 100
+PASS: actual n8n production webhook, authenticated HTTP request, SQLite persistence, scoring, replay protection. Synthetic data only.

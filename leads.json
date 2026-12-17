@@ -1,0 +1,182 @@
+[
+  {
+    "company": "DemoWheatA",
+    "group": "DemoWheatA",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheata",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": true,
+      "quality": null,
+      "scale": true
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoWheatB",
+    "group": "DemoWheatB",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheatb",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": null,
+      "quality": null,
+      "scale": null
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoWheatC",
+    "group": "DemoWheatC",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheatc",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": true,
+      "quality": null,
+      "scale": true
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoWheatD",
+    "group": "DemoWheatD",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheatd",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": null,
+      "quality": null,
+      "scale": null
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoWheatE",
+    "group": "DemoWheatE",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheate",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": true,
+      "quality": null,
+      "scale": true
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoWheatF",
+    "group": "DemoWheatF",
+    "segment": "Example flour mill",
+    "crop": "Wheat",
+    "source": "https://example.invalid/demowheatf",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": null,
+      "quality": null,
+      "scale": null
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoRiceA",
+    "group": "DemoRiceA",
+    "segment": "Example rice processor",
+    "crop": "Rice",
+    "source": "https://example.invalid/demoricea",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": true,
+      "quality": null,
+      "scale": true
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoRiceB",
+    "group": "DemoRiceB",
+    "segment": "Example rice processor",
+    "crop": "Rice",
+    "source": "https://example.invalid/demoriceb",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": null,
+      "quality": null,
+      "scale": null
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoMaizeA",
+    "group": "DemoMaizeA",
+    "segment": "Example maize processor",
+    "crop": "Maize",
+    "source": "https://example.invalid/demomaizea",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": true,
+      "quality": null,
+      "scale": true
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  },
+  {
+    "company": "DemoMaizeB",
+    "group": "DemoMaizeB",
+    "segment": "Example maize processor",
+    "crop": "Maize",
+    "source": "https://example.invalid/demomaizeb",
+    "evidence": "Synthetic test fixture; no real source or company.",
+    "signals": {
+      "crop_match": true,
+      "intake": null,
+      "quality": null,
+      "scale": null
+    },
+    "role": "Quality operations",
+    "hypothesis": "Illustrative visual inspection discovery hypothesis.",
+    "discovery_question": "Which visual inspection tasks could be evaluated for consistency?",
+    "enrichment_origin": "Synthetic scenario generated for a public demonstration."
+  }
+]

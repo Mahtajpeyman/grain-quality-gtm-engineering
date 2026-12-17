@@ -1,0 +1,13 @@
+test_auth (__main__.EndToEnd.test_auth) ... ok
+test_company_dedupe (__main__.EndToEnd.test_company_dedupe) ... ok
+test_invalid_payload (__main__.EndToEnd.test_invalid_payload) ... ok
+test_replay_and_conflict (__main__.EndToEnd.test_replay_and_conflict) ... ok
+test_review_is_not_send (__main__.EndToEnd.test_review_is_not_send) ... ok
+test_seed_filter_metrics (__main__.EndToEnd.test_seed_filter_metrics) ... ok
+test_stage_and_gate (__main__.EndToEnd.test_stage_and_gate) ... ok
+test_unknown_not_false (__main__.EndToEnd.test_unknown_not_false) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.086s
+
+OK
