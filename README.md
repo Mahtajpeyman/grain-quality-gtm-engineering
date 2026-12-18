@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering/actions/workflows/ci.yml)
 
-[Case study](V2_CASE_STUDY.md) · [Dashboard HTML](DEMO_DASHBOARD.html) · [Test evidence](V2_TEST_RESULTS.txt) · [HubSpot integration evidence](HUBSPOT_CONNECTION_TEST.md)
+[Case study](V2_CASE_STUDY.md) · **[Open interactive live demo](https://mahtajpeyman.github.io/grain-quality-gtm-engineering/)** · [Static benchmark HTML](DEMO_DASHBOARD.html) · [Test evidence](V2_TEST_RESULTS.txt) · [HubSpot integration evidence](HUBSPOT_CONNECTION_TEST.md)
 
 ## Business problem
 
