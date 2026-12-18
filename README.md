@@ -1,24 +1,66 @@
-# AI-assisted GTM Engineering | Grain Quality Control
+# Industrial B2B GTM Engine
 
-A public, privacy-preserving reference project for machine-vision venture development. This repository demonstrates account-based market discovery for wheat, rice and maize inspection; it does not disclose the venture's actual customer list, technical design, deal status or private data.
+**An evidence-driven revenue operations portfolio for industrial machine vision.**
 
-**Public demo data is synthetic.** The source code is an AI-assisted reference implementation, not a production CRM. All company names, URLs, hypotheses and account scores in the fixtures are fictional.
+[![CI](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering/actions/workflows/ci.yml)
 
-## Version 2 — Industrial B2B GTM engine
+[Case study](V2_CASE_STUDY.md) · [Dashboard HTML](DEMO_DASHBOARD.html) · [Test evidence](V2_TEST_RESULTS.txt) · [HubSpot integration evidence](HUBSPOT_CONNECTION_TEST.md)
 
-The new local demo extends the original proof of concept with account upserts, tier-based routing, research output validation, a human-review queue, simulated reply classification, and an interactive pipeline dashboard. The original implementation and evidence remain below.
+## Business problem
 
-- [V2 case study and reproducibility guide](V2_CASE_STUDY.md)
-- [V2 test results](V2_TEST_RESULTS.txt) · [Measured demo metrics](DEMO_METRICS.json)
-- [Dashboard HTML](DEMO_DASHBOARD.html) (download and open locally) · [CRM preview](CRM_UPSERT_PREVIEW.csv) · [Campaign drafts preview](CAMPAIGN_DRAFTS_PREVIEW.csv)
-- [n8n v2 template](n8n_v2_intake.json) · [Verified v1 HubSpot read-only connection](HUBSPOT_CONNECTION_TEST.md)
+Industrial AI teams need to identify the right manufacturing accounts, evaluate buying signals and prepare discovery without wasting sales capacity or corrupting CRM data. This portfolio models a grain-quality inspection venture's workflow with fictional accounts only; it is not the venture's actual commercial dataset or production system.
+
+## What the system does
+
+```mermaid
+flowchart LR
+ A[Account discovery fixture] --> B[Enrichment + evidence]
+ B --> C[Fit scoring and research]
+ C --> D[(SQLite CRM upsert)]
+ D --> E[Human review queue]
+ E --> F[Simulated reply triage]
+ F --> G[Pipeline analytics]
+ N[n8n webhook template] --> D
+```
+
+| Demonstrated | Measured synthetic run |
+|---|---:|
+| Intake events processed | 12 |
+| Unique fictional accounts | 10 |
+| Tier A / B | 5 / 5 |
+| Duplicate event replay / account update | 1 / 1 |
+| Automated v2 tests | 11 passing |
+| Live campaign sends / CRM writes | 0 / 0 |
+
+## Execution status
+
+- **Verified locally:** authenticated API, event replay protection, account upsert, score ranges, draft review, suppression, reporting and eleven automated v2 tests.
+- **Verified separately in v1:** read-only HubSpot connection, Clay prospecting activity, and native n8n webhook workflow execution.
+- **Explicitly simulated:** Sales Navigator-style input, Clay-style enrichment, campaign replies, CRM write/export preview, and Lemlist-style draft handoff. No external send or write.
+- **Optional:** Claude research adapter; structured response contract tested with a mock, not live API billing. The default demo uses offline research templates.
+
+## Run and inspect
 
 ```bash
+python test_engine.py
 python test_gtm_v2.py
 python gtm_v2.py demo --db demo_v2.db --out demo_output
 ```
 
-**Implementation boundary:** no live campaign, Sales Navigator, Clay-to-HubSpot write sync, or live Claude API call is claimed. The optional Claude adapter was tested with an injected mock transport. The local demo uses synthetic fixtures and offline research by default. No actual customer data or credentials are included.
+Open `demo_output/demo_dashboard.html`. A new database path is required for every demo run. Python 3.10+; no paid services or pip requirements for the default demo.
+
+| Inspect | File |
+|---|---|
+| Architecture, trade-offs and limits | [V2_CASE_STUDY.md](V2_CASE_STUDY.md) |
+| Actual local benchmark and counts | [DEMO_METRICS.json](DEMO_METRICS.json) |
+| CRM mapping and review exports | [CRM_UPSERT_PREVIEW.csv](CRM_UPSERT_PREVIEW.csv), [CAMPAIGN_DRAFTS_PREVIEW.csv](CAMPAIGN_DRAFTS_PREVIEW.csv) |
+| Workflow import | [n8n_v2_intake.json](n8n_v2_intake.json) |
+| Implementation and tests | [gtm_v2.py](gtm_v2.py), [test_gtm_v2.py](test_gtm_v2.py) |
+
+All public data is synthetic. No actual customer names, contacts, CRM IDs, credentials, agreements or commercial figures are published. AI-assisted implementation; decisions and validation evidence are inspectable.
+
+<details>
+<summary>Original v1 architecture, runtime evidence and reproduction guide (preserved)</summary>
 
 ## Architecture
 
@@ -76,3 +118,5 @@ AI assistance was used for implementation and development. Separate live HubSpot
 ## Reproduce the n8n workflow
 
 Import n8n_intake.json into a self-hosted n8n instance. Configure one local Header Auth credential using Authorization: Bearer [your randomly generated GTM_TOKEN], assign it to both the webhook and the outgoing HTTP request, and publish the workflow. Start engine.py on localhost:8765; when n8n is in a separate container, change its target URL to the reachable engine host. Start n8n on localhost:5678. With GTM_TOKEN set in the test terminal, run python test_n8n_runtime.py from the repository folder. The test expects an initially empty demo database and uses only synthetic data.
+
+</details>
