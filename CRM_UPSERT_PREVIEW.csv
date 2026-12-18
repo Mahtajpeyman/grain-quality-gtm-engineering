@@ -1,0 +1,11 @@
+domain,company,crop,role,score_min,score_max,coverage,tier
+demomaizea.invalid,DemoMaizeA,Maize,Quality operations,75,100,75,A
+demoricea.invalid,DemoRiceA,Rice,Quality operations,75,100,75,A
+demowheata.invalid,DemoWheatA,Wheat,Quality operations,75,100,75,A
+demowheatc.invalid,DemoWheatC,Wheat,Quality operations,75,100,75,A
+demowheate.invalid,DemoWheatE,Wheat,Quality operations,75,100,75,A
+demomaizeb.invalid,DemoMaizeB,Maize,Quality operations,35,100,35,B
+demoriceb.invalid,DemoRiceB,Rice,Quality operations,35,100,35,B
+demowheatb.invalid,DemoWheatB,Wheat,Quality operations,35,100,35,B
+demowheatd.invalid,DemoWheatD,Wheat,Quality operations,35,100,35,B
+demowheatf.invalid,DemoWheatF,Wheat,Quality operations,35,100,35,B

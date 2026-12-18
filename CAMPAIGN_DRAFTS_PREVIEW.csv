@@ -1,0 +1,26 @@
+domain,subject,body,status,reply_category,next_action
+demomaizea.invalid,Discovery: maize quality inspection,"Hello Quality operations team,
+
+The fictional maize account may benefit from more consistent visual quality checks; validate before any pilot. Which maize quality checks take the most manual effort?
+
+Demo only — not for sending.",simulated_reply,interested,Queue discovery follow-up for review
+demoricea.invalid,Discovery: rice quality inspection,"Hello Quality operations team,
+
+The fictional rice account may benefit from more consistent visual quality checks; validate before any pilot. Which rice quality checks take the most manual effort?
+
+Demo only — not for sending.",rejected,,
+demowheata.invalid,Discovery: wheat quality inspection,"Hello Quality operations team,
+
+The fictional wheat account may benefit from more consistent visual quality checks; validate before any pilot. Which wheat quality checks take the most manual effort?
+
+Demo only — not for sending.",pending_review,,
+demowheatc.invalid,Discovery: wheat quality inspection,"Hello Quality operations team,
+
+The fictional wheat account may benefit from more consistent visual quality checks; validate before any pilot. Which wheat quality checks take the most manual effort?
+
+Demo only — not for sending.",suppressed,unsubscribe,Suppress future outreach
+demowheate.invalid,Discovery: wheat quality inspection,"Hello Quality operations team,
+
+The fictional wheat account may benefit from more consistent visual quality checks; validate before any pilot. Which wheat quality checks take the most manual effort?
+
+Demo only — not for sending.",rejected,,

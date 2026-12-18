@@ -1,0 +1,34 @@
+{
+  "accounts": 10,
+  "tiers": {
+    "A": 5,
+    "B": 5
+  },
+  "draft_statuses": {
+    "simulated_reply": 1,
+    "rejected": 2,
+    "pending_review": 1,
+    "suppressed": 1
+  },
+  "reply_categories": {
+    "interested": 1,
+    "unsubscribe": 1
+  },
+  "live_emails_sent": 0,
+  "live_crm_writes": 0,
+  "audit": {
+    "created": 10,
+    "draft_created": 5,
+    "review": 4,
+    "synthetic_reply": 2,
+    "updated": 1
+  },
+  "benchmark": {
+    "events_processed": 12,
+    "created": 10,
+    "updated": 1,
+    "replayed": 1,
+    "elapsed_ms": 19.06,
+    "scope": "local synthetic demo; not production throughput"
+  }
+}

@@ -4,6 +4,22 @@ A public, privacy-preserving reference project for machine-vision venture develo
 
 **Public demo data is synthetic.** The source code is an AI-assisted reference implementation, not a production CRM. All company names, URLs, hypotheses and account scores in the fixtures are fictional.
 
+## Version 2 — Industrial B2B GTM engine
+
+The new local demo extends the original proof of concept with account upserts, tier-based routing, research output validation, a human-review queue, simulated reply classification, and an interactive pipeline dashboard. The original implementation and evidence remain below.
+
+- [V2 case study and reproducibility guide](V2_CASE_STUDY.md)
+- [V2 test results](V2_TEST_RESULTS.txt) · [Measured demo metrics](DEMO_METRICS.json)
+- [Dashboard HTML](DEMO_DASHBOARD.html) (download and open locally) · [CRM preview](CRM_UPSERT_PREVIEW.csv) · [Campaign drafts preview](CAMPAIGN_DRAFTS_PREVIEW.csv)
+- [n8n v2 template](n8n_v2_intake.json) · [Verified v1 HubSpot read-only connection](HUBSPOT_CONNECTION_TEST.md)
+
+```bash
+python test_gtm_v2.py
+python gtm_v2.py demo --db demo_v2.db --out demo_output
+```
+
+**Implementation boundary:** no live campaign, Sales Navigator, Clay-to-HubSpot write sync, or live Claude API call is claimed. The optional Claude adapter was tested with an injected mock transport. The local demo uses synthetic fixtures and offline research by default. No actual customer data or credentials are included.
+
 ## Architecture
 
 ```mermaid
