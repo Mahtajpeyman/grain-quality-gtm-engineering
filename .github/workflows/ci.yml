@@ -1,0 +1,24 @@
+name: Test GTM reference engine
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run existing and v2 tests
+        run: |
+          python test_engine.py
+          python test_gtm_v2.py
+      - name: Smoke-test reproducible demo
+        run: python gtm_v2.py demo --db /tmp/gtm-ci.db --out /tmp/gtm-ci-output
